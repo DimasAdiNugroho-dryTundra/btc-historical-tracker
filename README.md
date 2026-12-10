@@ -6,7 +6,7 @@
 [![Network](https://img.shields.io/badge/Network-Bitcoin_Mainnet-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white)](https://github.com)
 [![Automation](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
 [![Data Feed](https://img.shields.io/badge/Data_Feed-Coinbase_Exchange_API-F0B90B?style=for-the-badge&logo=binance&logoColor=black)](https://api.binance.com)
-[![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--09%2010:14%20UTC-212121?style=for-the-badge&logo=clock&logoColor=white)](https://github.com)
+[![Last Updated](https://img.shields.io/badge/Last_Updated-2026--12--10%2013:34%20UTC-212121?style=for-the-badge&logo=clock&logoColor=white)](https://github.com)
 
 </div>
 
@@ -18,10 +18,10 @@ Real-time Bitcoin ($BTC) market tracking telemetry, algorithmic historical bench
 
 | Telemetry Metric | Spot Value (USD) | 24h Trend / Spread | Reference Context |
 | :--- | :--- | :--- | :--- |
-| **Current BTC Price** | **$48,423.23** | 🟢 `+2.41%` | Real-time Aggregate Spot |
-| **24h Price Range** | `$46,801.84 — $48,600.00` | `Spread: $1,798.16` | Intraday Volatility Band |
-| **24h Trading Volume** | `$206.16 M` | `4,257.53 BTC` | 24h Spot Pair Turnover |
-| **Estimated Market Cap** | `$961.20 B` | `Rank #1` | Circulating Supply: ~19.85M BTC |
+| **Current BTC Price** | **$48,060.08** | 🔴 `-4.71%` | Real-time Aggregate Spot |
+| **24h Price Range** | `$47,462.08 — $50,437.22` | `Spread: $2,975.14` | Intraday Volatility Band |
+| **24h Trading Volume** | `$374.72 M` | `7,796.82 BTC` | 24h Spot Pair Turnover |
+| **Estimated Market Cap** | `$953.99 B` | `Rank #1` | Circulating Supply: ~19.85M BTC |
 
 ---
 
@@ -39,13 +39,13 @@ Comparison of current spot valuation against standard macroeconomic and historic
 
 | Timeframe Horizon | Benchmark Date | Historical Base Price | Net Change ($) | ROI Return (%) | Direction & Velocity |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **24 Hours** | `2026-12-08` | $47,283.62 | `+$1,139.61` | 🟢 +2.41% | Intraday Shift |
-| **7 Days** | `2026-12-02` | $58,856.59 | `-$10,433.36` | 🔴 -17.73% | Weekly Momentum |
-| **30 Days (1M)** | `2026-11-09` | $75,259.28 | `-$26,836.05` | 🔴 -35.66% | Monthly Trajectory |
-| **90 Days (Quarterly)** | `2026-09-10` | $76,536.55 | `-$28,113.32` | 🔴 -36.73% | Quarterly Baseline |
-| **180 Days (Half-Year)** | `2026-06-12` | $63,538.43 | `-$15,115.20` | 🔴 -23.79% | Semi-Annual Cycle |
-| **365 Days (1 Year)** | `2025-12-25` | $87,171.68 | `-$38,748.45` | 🔴 -44.45% | Macro Annual Delta |
-| **All-Time High (ATH)** | `2025-01-20` | $108,900.00 | `-$60,476.77` | 🔴 `-55.53%` | Peak Drawdown |
+| **24 Hours** | `2026-12-09` | $50,438.99 | `-$2,378.91` | 🔴 -4.72% | Intraday Shift |
+| **7 Days** | `2026-12-03` | $52,752.73 | `-$4,692.65` | 🔴 -8.90% | Weekly Momentum |
+| **30 Days (1M)** | `2026-11-10` | $73,697.87 | `-$25,637.79` | 🔴 -34.79% | Monthly Trajectory |
+| **90 Days (Quarterly)** | `2026-09-11` | $77,208.55 | `-$29,148.47` | 🔴 -37.75% | Quarterly Baseline |
+| **180 Days (Half-Year)** | `2026-06-13` | $64,429.99 | `-$16,369.91` | 🔴 -25.41% | Semi-Annual Cycle |
+| **365 Days (1 Year)** | `2025-12-26` | $87,296.01 | `-$39,235.93` | 🔴 -44.95% | Macro Annual Delta |
+| **All-Time High (ATH)** | `2025-01-20` | $108,900.00 | `-$60,839.92` | 🔴 `-55.87%` | Peak Drawdown |
 
 ---
 
@@ -55,13 +55,13 @@ Detailed historical daily candlestick telemetry for the last 7 trading sessions.
 
 | Date (UTC) | Open (USD) | High (USD) | Low (USD) | Close (USD) | 24h Change | Volume (BTC) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `2026-12-09` | $47,283.62 | $48,600.00 | $46,801.84 | $48,423.23 | 🟢 +2.41% | `4,257.53 BTC` |
+| `2026-12-10` | $50,437.22 | $50,437.22 | $47,462.08 | $48,060.08 | 🔴 -4.71% | `7,796.82 BTC` |
+| `2026-12-09` | $47,283.62 | $51,081.43 | $46,801.84 | $50,438.99 | 🟢 +6.67% | `24,959.43 BTC` |
 | `2026-12-08` | $47,400.01 | $48,148.00 | $46,157.89 | $47,283.62 | 🔴 -0.25% | `20,464.10 BTC` |
 | `2026-12-07` | $46,390.51 | $48,736.65 | $45,828.59 | $47,399.07 | 🟢 +2.17% | `32,077.35 BTC` |
 | `2026-12-06` | $43,021.46 | $47,267.54 | $42,883.56 | $46,390.51 | 🟢 +7.83% | `29,805.06 BTC` |
 | `2026-12-05` | $45,429.12 | $45,871.34 | $40,810.66 | $43,023.47 | 🔴 -5.30% | `63,022.03 BTC` |
 | `2026-12-04` | $52,753.08 | $53,527.59 | $41,679.00 | $45,442.63 | 🔴 -13.86% | `68,675.07 BTC` |
-| `2026-12-03` | $58,857.37 | $59,565.32 | $50,730.05 | $52,752.73 | 🔴 -10.37% | `74,332.15 BTC` |
 
 ---
 
@@ -88,6 +88,6 @@ Detailed historical daily candlestick telemetry for the last 7 trading sessions.
 
 <div align="center">
 
-*Last Telemetry Sync: `2026-12-09 10:14:21 UTC` • Data Feed: `Coinbase Exchange API (BTC/USD)` • Status: `Operational (HTTP 200 OK)`*
+*Last Telemetry Sync: `2026-12-10 13:34:21 UTC` • Data Feed: `Coinbase Exchange API (BTC/USD)` • Status: `Operational (HTTP 200 OK)`*
 
 </div>
