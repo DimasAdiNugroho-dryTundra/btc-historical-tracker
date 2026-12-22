@@ -15,7 +15,7 @@
 
   <!-- Title & Current Price Badge -->
   <text x="75" y="28" fill="#8b949e" font-size="12" font-weight="600" letter-spacing="0.8">BITCOIN 30-DAY ROLLING SPOT TREND (USD)</text>
-  <text x="765" y="28" text-anchor="end" fill="#FF5252" font-size="14" font-weight="700">$45,539.62 (-25.54%)</text>
+  <text x="765" y="28" text-anchor="end" fill="#FF5252" font-size="14" font-weight="700">$44,764.76 (-26.84%)</text>
 
   <!-- Horizontal Gridlines & Price Labels -->
   <line x1="75" y1="45" x2="765" y2="45" stroke="#21262d" stroke-width="1" stroke-dasharray="4,4"/>
@@ -28,14 +28,14 @@
   <text x="65" y="279" text-anchor="end" fill="#8b949e" font-size="11">$43,021</text>
 
   <!-- Area Fill & Trend Curve -->
-  <path d="M 75.0,45.3 L 98.8,45.0 L 122.6,63.3 L 146.4,55.2 L 170.2,53.8 L 194.0,61.9 L 217.8,68.7 L 241.6,60.8 L 265.3,65.9 L 289.1,64.8 L 312.9,74.5 L 336.7,151.8 L 360.5,244.5 L 384.3,275.0 L 408.1,232.4 L 431.9,219.6 L 455.7,221.0 L 479.5,181.1 L 503.3,226.1 L 527.1,225.5 L 550.9,217.0 L 574.7,217.4 L 598.4,241.1 L 622.2,259.6 L 646.0,262.8 L 669.8,252.9 L 693.6,241.1 L 717.4,224.1 L 741.2,232.2 L 765.0,243.1 L 765.0,275.0 L 75.0,275.0 Z" fill="url(#areaGrad)" />
-  <path d="M 75.0,45.3 L 98.8,45.0 L 122.6,63.3 L 146.4,55.2 L 170.2,53.8 L 194.0,61.9 L 217.8,68.7 L 241.6,60.8 L 265.3,65.9 L 289.1,64.8 L 312.9,74.5 L 336.7,151.8 L 360.5,244.5 L 384.3,275.0 L 408.1,232.4 L 431.9,219.6 L 455.7,221.0 L 479.5,181.1 L 503.3,226.1 L 527.1,225.5 L 550.9,217.0 L 574.7,217.4 L 598.4,241.1 L 622.2,259.6 L 646.0,262.8 L 669.8,252.9 L 693.6,241.1 L 717.4,224.1 L 741.2,232.2 L 765.0,243.1" fill="none" stroke="#FF5252" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M 75.0,45.0 L 98.8,63.3 L 122.6,55.2 L 146.4,53.8 L 170.2,61.9 L 194.0,68.7 L 217.8,60.8 L 241.6,65.9 L 265.3,64.8 L 289.1,74.5 L 312.9,151.8 L 336.7,244.5 L 360.5,275.0 L 384.3,232.4 L 408.1,219.6 L 431.9,221.0 L 455.7,181.1 L 479.5,226.1 L 503.3,225.5 L 527.1,217.0 L 550.9,217.4 L 574.7,241.1 L 598.4,259.6 L 622.2,262.8 L 646.0,252.9 L 669.8,241.1 L 693.6,224.1 L 717.4,232.2 L 741.2,250.0 L 765.0,252.9 L 765.0,275.0 L 75.0,275.0 Z" fill="url(#areaGrad)" />
+  <path d="M 75.0,45.0 L 98.8,63.3 L 122.6,55.2 L 146.4,53.8 L 170.2,61.9 L 194.0,68.7 L 217.8,60.8 L 241.6,65.9 L 265.3,64.8 L 289.1,74.5 L 312.9,151.8 L 336.7,244.5 L 360.5,275.0 L 384.3,232.4 L 408.1,219.6 L 431.9,221.0 L 455.7,181.1 L 479.5,226.1 L 503.3,225.5 L 527.1,217.0 L 550.9,217.4 L 574.7,241.1 L 598.4,259.6 L 622.2,262.8 L 646.0,252.9 L 669.8,241.1 L 693.6,224.1 L 717.4,232.2 L 741.2,250.0 L 765.0,252.9" fill="none" stroke="#FF5252" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
 
   <!-- Last Point Indicator -->
-  <circle cx="765.0" cy="243.1" r="4.5" fill="#ffffff" stroke="#FF5252" stroke-width="2.5"/>
+  <circle cx="765.0" cy="252.9" r="4.5" fill="#ffffff" stroke="#FF5252" stroke-width="2.5"/>
 
   <!-- Date Axis Labels -->
-  <text x="75.0" y="305" fill="#8b949e" font-size="11" text-anchor="start">2026-11-22</text>
-  <text x="431.9" y="305" fill="#8b949e" font-size="11" text-anchor="middle">2026-12-07</text>
-  <text x="765.0" y="305" fill="#8b949e" font-size="11" text-anchor="end">2026-12-21</text>
+  <text x="75.0" y="305" fill="#8b949e" font-size="11" text-anchor="start">2026-11-23</text>
+  <text x="431.9" y="305" fill="#8b949e" font-size="11" text-anchor="middle">2026-12-08</text>
+  <text x="765.0" y="305" fill="#8b949e" font-size="11" text-anchor="end">2026-12-22</text>
 </svg>
